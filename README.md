@@ -14,3 +14,12 @@ For other useful tools, guides and courses, check out these [related resources f
 ## License
 
 MIT License
+
+---
+
+### Créditos e fonte original
+
+Este repositório é um fork de [openai/openai-cookbook](https://github.com/openai/openai-cookbook), criado e mantido pelos autores originais. Todo o crédito é deles.  
+Licença: MIT License (mantida sem alterações).
+
+**Fonte original:** https://github.com/openai/openai-cookbook
